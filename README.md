@@ -34,7 +34,7 @@ Install the package from the release ISO or from the repository pool, then refre
 package index:
 
 ```sh
-sudo dpkg -i fluorine-keyring_0.0.1_all.deb
+sudo dpkg -i fluorine-keyring_0.0.2_all.deb
 sudo apt-get update
 ```
 
