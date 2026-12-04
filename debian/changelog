@@ -1,3 +1,10 @@
+fluorine-keyring (0.0.4) trixie; urgency=medium
+
+  * Mark the repository source and package pin as intentional package content
+    for lintian.
+
+ -- gowthvm <gowthamgkofficial@gmail.com>  Fri, 04 Dec 2026 17:34:45 +0000
+
 fluorine-keyring (0.0.3) trixie; urgency=medium
 
   * Pin FluorineOS packages to the signed archive identity

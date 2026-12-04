@@ -1,0 +1,4 @@
+# This package intentionally installs the official Signed-By source and its
+# package-scoped origin pin; both are the package's advertised purpose.
+fluorine-keyring: package-installs-apt-sources
+fluorine-keyring: package-installs-apt-preferences
