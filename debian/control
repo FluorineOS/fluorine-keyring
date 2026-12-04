@@ -9,9 +9,10 @@ Rules-Requires-Root: no
 Package: fluorine-keyring
 Architecture: all
 Depends: ${misc:Depends}
-Description: FluorineOS APT archive keyring and source configuration
- This package installs the FluorineOS archive GPG keyring and APT source
- definition for the official FluorineOS package repository.
+Description: FluorineOS APT archive keyring, source, and origin pin
+ This package installs the FluorineOS archive GPG keyring, APT source
+ definition, and package-scoped pin for the official FluorineOS repository.
  .
  - /usr/share/keyrings/fluorineos-archive-keyring.gpg
  - /etc/apt/sources.list.d/fluorineos.sources
+ - /etc/apt/preferences.d/fluorineos.pref

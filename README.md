@@ -16,6 +16,7 @@ obtained outside the ISO.
 | --- | --- |
 | `/usr/share/keyrings/fluorineos-archive-keyring.gpg` | Binary archive signing keyring |
 | `/etc/apt/sources.list.d/fluorineos.sources` | deb822 APT source definition |
+| `/etc/apt/preferences.d/fluorineos.pref` | Restricts `fluorine-*` packages to the signed FluorineOS `trixie` archive |
 
 ## Source Definition
 
@@ -28,13 +29,18 @@ Architectures: amd64
 Signed-By: /usr/share/keyrings/fluorineos-archive-keyring.gpg
 ```
 
+The archive's signed `Release` metadata identifies it as `Origin: FluorineOS`,
+`Codename: trixie`. The package pin prefers only `fluorine-*` packages from that
+identity and rejects those package names from other origins; Debian's ordinary
+packages keep their normal APT priorities.
+
 ## Install
 
 Install the package from the release ISO or from the repository pool, then refresh the
 package index:
 
 ```sh
-sudo dpkg -i fluorine-keyring_0.0.2_all.deb
+sudo dpkg -i fluorine-keyring_0.0.3_all.deb
 sudo apt-get update
 ```
 
@@ -55,7 +61,7 @@ Requires `dpkg-dev` and `debhelper` on Debian 13 `amd64`.
 git clone https://github.com/FluorineOS/fluorine-keyring.git
 cd fluorine-keyring
 dpkg-buildpackage -us -uc -b
-dpkg-deb -c ../fluorine-keyring_0.0.2_all.deb
+dpkg-deb -c ../fluorine-keyring_0.0.3_all.deb
 ```
 
 The built `.deb` is written to the parent directory.

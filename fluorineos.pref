@@ -1,0 +1,7 @@
+Package: fluorine-*
+Pin: release o=FluorineOS,n=trixie
+Pin-Priority: 600
+
+Package: fluorine-*
+Pin: release o=*
+Pin-Priority: -1
