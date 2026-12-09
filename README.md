@@ -1,4 +1,4 @@
-# FluorineOS Keyring
+﻿# FluorineOS Keyring
 
 `Debian 13 Trixie | amd64`
 
@@ -40,7 +40,7 @@ Install the package from the release ISO or from the repository pool, then refre
 package index:
 
 ```sh
-sudo dpkg -i fluorine-keyring_0.0.3_all.deb
+sudo dpkg -i fluorine-keyring_0.0.4_all.deb
 sudo apt-get update
 ```
 
@@ -61,7 +61,7 @@ Requires `dpkg-dev` and `debhelper` on Debian 13 `amd64`.
 git clone https://github.com/FluorineOS/fluorine-keyring.git
 cd fluorine-keyring
 dpkg-buildpackage -us -uc -b
-dpkg-deb -c ../fluorine-keyring_0.0.3_all.deb
+dpkg-deb -c ../fluorine-keyring_0.0.4_all.deb
 ```
 
 The built `.deb` is written to the parent directory.
