@@ -1,4 +1,4 @@
-﻿# FluorineOS Keyring
+# FluorineOS Keyring
 
 `Debian 13 Trixie | amd64`
 
